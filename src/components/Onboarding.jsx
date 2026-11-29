@@ -290,7 +290,7 @@ export default function Onboarding({ onComplete }) {
           min-height: 100svh;
           min-height: 100dvh;
           padding: 1rem;
-          background: transparent;
+          background: #ffffff;
         }
 
         .auth-card {
@@ -547,7 +547,7 @@ export default function Onboarding({ onComplete }) {
         .custom-input:focus {
           background: #fff;
           border-color: var(--primary);
-          box-shadow: 0 0 0 4px rgba(157, 116, 255, 0.15);
+          box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.15);
         }
         .custom-input:disabled { opacity: 0.6; }
 

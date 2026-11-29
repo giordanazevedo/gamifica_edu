@@ -157,7 +157,7 @@ export default function FirstVisitSetup({ profile, onComplete }) {
           min-height: 100dvh;
           place-items: center;
           padding: calc(22px + env(safe-area-inset-top)) 14px calc(22px + env(safe-area-inset-bottom));
-          background: linear-gradient(145deg, #eef2ff, #f8fafc 55%, #f5f3ff);
+          background: #ffffff;
           font-family: inherit;
         }
 
@@ -166,7 +166,7 @@ export default function FirstVisitSetup({ profile, onComplete }) {
           padding: 24px 22px;
           border: 1px solid #e2e8f0;
           border-radius: 28px;
-          background: rgba(255, 255, 255, 0.97);
+          background: #ffffff;
           box-shadow: 0 20px 55px rgba(30, 41, 59, 0.13);
           text-align: center;
         }
@@ -195,7 +195,7 @@ export default function FirstVisitSetup({ profile, onComplete }) {
 
         .first-visit-progress span.active {
           width: 38px;
-          background: #7c3aed;
+          background: #ea580c;
         }
 
         .first-visit-icon {
@@ -205,8 +205,8 @@ export default function FirstVisitSetup({ profile, onComplete }) {
           place-items: center;
           margin: 0 auto 15px;
           border-radius: 26px;
-          background: linear-gradient(135deg, #ede9fe, #dbeafe);
-          color: #6d28d9;
+          background: linear-gradient(135deg, #ffedd5, #fee2e2);
+          color: #dc2626;
         }
 
         .first-visit-icon.profile {
@@ -215,7 +215,7 @@ export default function FirstVisitSetup({ profile, onComplete }) {
         }
 
         .first-visit-kicker {
-          color: #7c3aed;
+          color: #ea580c;
           font-size: 0.7rem;
           font-weight: 900;
           letter-spacing: 0.12em;
@@ -265,8 +265,8 @@ export default function FirstVisitSetup({ profile, onComplete }) {
 
         .first-visit-next {
           flex: 1;
-          background: linear-gradient(135deg, #7c3aed, #5b21b6);
-          box-shadow: 0 6px 14px rgba(91, 33, 182, 0.2);
+          background: linear-gradient(135deg, #f97316, #dc2626);
+          box-shadow: 0 6px 14px rgba(220, 38, 38, 0.24);
           color: white;
         }
 
@@ -304,9 +304,9 @@ export default function FirstVisitSetup({ profile, onComplete }) {
         }
 
         .first-visit-form input:focus {
-          border-color: #8b5cf6;
+          border-color: #f97316;
           background: white;
-          box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.12);
+          box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.14);
         }
 
         .first-visit-avatar-grid {
@@ -344,9 +344,9 @@ export default function FirstVisitSetup({ profile, onComplete }) {
         }
 
         .first-visit-avatar.selected {
-          border-color: #7c3aed;
-          background: #f3e8ff;
-          box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+          border-color: #ea580c;
+          background: #fff7ed;
+          box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.14);
         }
 
         .first-visit-error {

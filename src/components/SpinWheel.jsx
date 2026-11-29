@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 const PRIZES = [
-  { id: 0, label: '+500 XP', color: '#8B5CF6', type: 'xp', value: 500 },
+  { id: 0, label: '+500 XP', color: '#F97316', type: 'xp', value: 500 },
   { id: 1, label: '+1 Vida', color: '#EC4899', type: 'life', value: 1 },
   { id: 2, label: '+100 XP', color: '#10B981', type: 'xp', value: 100 },
   { id: 3, label: 'Quase!', color: '#94A3B8', type: 'none', value: 0 },

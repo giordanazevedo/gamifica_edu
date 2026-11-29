@@ -235,8 +235,8 @@ export default function PvPBattleArena({
             overflow: hidden;
             padding: 3px;
             border-radius: 30px;
-            background: linear-gradient(135deg, #a78bfa, #7c3aed 45%, #fbbf24);
-            box-shadow: 0 24px 55px rgba(76, 29, 149, 0.17);
+            background: linear-gradient(135deg, #f97316, #dc2626 45%, #fbbf24);
+            box-shadow: 0 24px 55px rgba(220, 38, 38, 0.17);
             animation: waitingCardEnter 0.45s ease both;
           }
 
@@ -247,7 +247,7 @@ export default function PvPBattleArena({
             top: -120px;
             left: calc(50% - 110px);
             border-radius: 50%;
-            background: rgba(167, 139, 250, 0.35);
+            background: rgba(251, 146, 60, 0.35);
             filter: blur(28px);
             pointer-events: none;
           }
@@ -260,7 +260,7 @@ export default function PvPBattleArena({
             gap: 12px;
             padding: clamp(24px, 6vw, 36px) clamp(18px, 5vw, 30px) 26px;
             border-radius: 27px;
-            background: linear-gradient(160deg, #fff 0%, #fbfaff 62%, #f8f7ff 100%);
+            background: linear-gradient(160deg, #fff 0%, #fffaf5 62%, #fff7ed 100%);
           }
 
           @keyframes waitingCardEnter {
@@ -275,9 +275,9 @@ export default function PvPBattleArena({
             display: grid;
             place-items: center;
             margin-bottom: 2px;
-            border: 1px solid #ede9fe;
+            border: 1px solid #fed7aa;
             border-radius: 28px;
-            background: linear-gradient(145deg, #f5f3ff, #fff7ed);
+            background: linear-gradient(145deg, #fff7ed, #fef2f2);
           }
 
           .waiting-emblem .pulsing-swords {
@@ -287,7 +287,7 @@ export default function PvPBattleArena({
             place-items: center;
             border-radius: 22px;
             background: white;
-            box-shadow: 0 8px 20px rgba(124, 58, 237, 0.12);
+            box-shadow: 0 8px 20px rgba(234, 88, 12, 0.12);
             animation: swordsPulse 1.5s infinite alternate;
           }
 
@@ -312,8 +312,8 @@ export default function PvPBattleArena({
           .waiting-kicker {
             padding: 6px 10px;
             border-radius: 999px;
-            background: #f3e8ff;
-            color: #7c3aed;
+            background: #ffedd5;
+            color: #ea580c;
             font-size: 0.65rem;
             font-weight: 900;
             letter-spacing: 0.1em;
@@ -342,7 +342,7 @@ export default function PvPBattleArena({
             gap: 12px;
             margin-top: 8px;
             padding: 12px;
-            border: 1px solid #e9e5f5;
+            border: 1px solid #fed7aa;
             border-radius: 18px;
             background: white;
             text-align: left;
@@ -400,26 +400,26 @@ export default function PvPBattleArena({
           }
 
           .waiting-progress-step.complete { color: #059669; }
-          .waiting-progress-step.active { color: #7c3aed; }
+          .waiting-progress-step.active { color: #ea580c; }
 
           .waiting-progress-line {
             width: clamp(12px, 5vw, 32px);
             height: 2px;
             border-radius: 2px;
-            background: #ddd6fe;
+            background: #fed7aa;
           }
 
           .waiting-progress-dot {
             width: 8px;
             height: 8px;
             border-radius: 50%;
-            background: #8b5cf6;
-            box-shadow: 0 0 0 4px #ede9fe;
+            background: #f97316;
+            box-shadow: 0 0 0 4px #ffedd5;
             animation: waitingDotPulse 1.5s ease-in-out infinite;
           }
 
           @keyframes waitingDotPulse {
-            50% { box-shadow: 0 0 0 7px rgba(237, 233, 254, 0.45); }
+            50% { box-shadow: 0 0 0 7px rgba(255, 237, 213, 0.55); }
           }
 
           .waiting-subject {
@@ -440,10 +440,10 @@ export default function PvPBattleArena({
             gap: 8px;
             margin-top: 4px;
             padding: 11px 16px;
-            border: 1px solid #ddd6fe;
+            border: 1px solid #fed7aa;
             border-radius: 14px;
             background: white;
-            color: #6d28d9;
+            color: #c2410c;
             font-size: 0.84rem;
             font-weight: 850;
             cursor: pointer;
@@ -451,7 +451,7 @@ export default function PvPBattleArena({
           }
 
           .cancel-match-btn:hover {
-            background: #f5f3ff;
+            background: #fff7ed;
             transform: translateY(-1px);
           }
 
@@ -519,10 +519,10 @@ export default function PvPBattleArena({
             justify-content: center;
             overflow: hidden;
             padding: 28px 16px;
-            border: 1px solid rgba(196, 181, 253, 0.8);
+            border: 1px solid rgba(253, 186, 116, 0.8);
             border-radius: 28px;
-            background: radial-gradient(ellipse at 50% 10%, #f5f3ff 0%, #ffffff 58%, #eff6ff 100%);
-            box-shadow: 0 18px 50px rgba(76, 29, 149, 0.12);
+            background: radial-gradient(ellipse at 50% 10%, #fff7ed 0%, #ffffff 58%, #fef2f2 100%);
+            box-shadow: 0 18px 50px rgba(220, 38, 38, 0.12);
             font-family: 'Inter', 'Segoe UI', sans-serif;
           }
 
@@ -534,7 +534,7 @@ export default function PvPBattleArena({
             width: 210px;
             height: 210px;
             border-radius: 50%;
-            background: rgba(167, 139, 250, 0.18);
+            background: rgba(251, 146, 60, 0.18);
             filter: blur(38px);
             transform: translateX(-50%);
             animation: duelGlow 2.4s ease-in-out infinite alternate;
@@ -551,10 +551,10 @@ export default function PvPBattleArena({
 
           .duel-kicker {
             padding: 6px 12px;
-            border: 1px solid #ddd6fe;
+            border: 1px solid #fed7aa;
             border-radius: 999px;
-            background: rgba(255, 255, 255, 0.85);
-            color: #6d28d9;
+            background: rgba(255, 255, 255, 0.9);
+            color: #c2410c;
             font-size: 0.7rem;
             font-weight: 900;
             letter-spacing: 0.16em;
@@ -562,7 +562,7 @@ export default function PvPBattleArena({
 
           .duel-heading {
             margin: 12px 0 24px;
-            color: #1e1b4b;
+            color: #1e293b;
             font-size: clamp(1.45rem, 6vw, 2rem);
             font-weight: 900;
             letter-spacing: -0.045em;
@@ -580,8 +580,8 @@ export default function PvPBattleArena({
             padding: 14px 10px;
             border: 1px solid #e2e8f0;
             border-radius: 22px;
-            background: rgba(255, 255, 255, 0.88);
-            box-shadow: 0 10px 30px rgba(30, 27, 75, 0.08);
+            background: rgba(255, 255, 255, 0.92);
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
           }
 
           .duel-player-card {
@@ -607,8 +607,8 @@ export default function PvPBattleArena({
             overflow: hidden;
             border: 3px solid white;
             border-radius: 50%;
-            background: linear-gradient(135deg, #ede9fe, #dbeafe);
-            box-shadow: 0 4px 12px rgba(76, 29, 149, 0.18);
+            background: linear-gradient(135deg, #ffedd5, #fee2e2);
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.18);
           }
 
           .duel-player-name {
@@ -627,8 +627,8 @@ export default function PvPBattleArena({
             align-items: center;
             justify-content: center;
             border-radius: 50%;
-            background: linear-gradient(145deg, #f5f3ff, #ede9fe);
-            box-shadow: 0 5px 16px rgba(124, 58, 237, 0.16);
+            background: linear-gradient(145deg, #fff7ed, #ffedd5);
+            box-shadow: 0 5px 16px rgba(234, 88, 12, 0.16);
             animation: duelIconFloat 1.8s ease-in-out infinite;
           }
 
@@ -650,8 +650,8 @@ export default function PvPBattleArena({
             margin-top: 28px;
             border: 4px solid rgba(255, 255, 255, 0.95);
             border-radius: 50%;
-            background: linear-gradient(145deg, #8b5cf6, #6d28d9);
-            box-shadow: 0 12px 32px rgba(109, 40, 217, 0.3), inset 0 2px 8px rgba(255,255,255,0.28);
+            background: linear-gradient(145deg, #f97316, #dc2626);
+            box-shadow: 0 12px 32px rgba(220, 38, 38, 0.3), inset 0 2px 8px rgba(255,255,255,0.28);
             color: white;
             font-size: ${countdown > 0 ? '3.6rem' : '1.65rem'};
             font-weight: 1000;
@@ -795,7 +795,7 @@ export default function PvPBattleArena({
           }
 
           .arena-result-container .result-card.draw::before {
-            background: linear-gradient(90deg, #60a5fa, #8b5cf6);
+            background: linear-gradient(90deg, #60a5fa, #f97316);
           }
 
           .arena-result-container .trophy-wrapper {
@@ -944,8 +944,8 @@ export default function PvPBattleArena({
             padding: 13px 16px;
             border: 0;
             border-radius: 16px;
-            background: linear-gradient(135deg, #7c3aed, #5b21b6);
-            box-shadow: 0 8px 18px rgba(91, 33, 182, 0.22);
+            background: linear-gradient(135deg, #f97316, #dc2626);
+            box-shadow: 0 8px 18px rgba(220, 38, 38, 0.24);
             color: white;
             cursor: pointer;
             font: inherit;
@@ -955,7 +955,7 @@ export default function PvPBattleArena({
           }
 
           .arena-result-container .back-lobby-btn:hover {
-            box-shadow: 0 10px 24px rgba(91, 33, 182, 0.3);
+            box-shadow: 0 10px 24px rgba(220, 38, 38, 0.32);
             transform: translateY(-2px);
           }
 
@@ -1183,11 +1183,11 @@ export default function PvPBattleArena({
           display: flex;
           align-items: center;
           justify-content: space-between;
-          background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+          background: linear-gradient(135deg, #ea580c 0%, #dc2626 100%);
           border-radius: 20px;
           padding: 14px;
           color: white;
-          box-shadow: 0 10px 25px -5px rgba(49, 46, 129, 0.4);
+          box-shadow: 0 10px 25px -5px rgba(220, 38, 38, 0.32);
           position: relative;
         }
 
@@ -1229,7 +1229,7 @@ export default function PvPBattleArena({
 
         .status-badge.hit { background: #10b981; color: white; }
         .status-badge.miss { background: #ef4444; color: white; }
-        .status-badge.opp-acted { background: #eab308; color: #1e1b4b; }
+        .status-badge.opp-acted { background: #eab308; color: #1e293b; }
 
         .hud-info {
           display: flex;
@@ -1240,7 +1240,7 @@ export default function PvPBattleArena({
         .hud-name {
           font-size: 0.85rem;
           font-weight: 700;
-          color: #e0e7ff;
+          color: #ffffff;
         }
 
         .hud-hp-bar {
@@ -1269,7 +1269,7 @@ export default function PvPBattleArena({
           padding: 18px;
           border: 1px solid #bfdbfe;
           border-radius: 18px;
-          background: linear-gradient(135deg, #eff6ff, #f5f3ff);
+          background: linear-gradient(135deg, #eff6ff, #fff7ed);
           box-shadow: 0 8px 20px rgba(59, 130, 246, 0.08);
         }
 
@@ -1446,7 +1446,7 @@ export default function PvPBattleArena({
         .round-badge {
           font-size: 0.7rem;
           font-weight: 700;
-          color: #93c5fd;
+          color: #fef3c7;
           text-transform: uppercase;
         }
 
@@ -1486,7 +1486,7 @@ export default function PvPBattleArena({
           border-radius: 20px;
           padding: 18px;
           box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-          border: 2px solid rgba(157, 116, 255, 0.2);
+          border: 2px solid rgba(249, 115, 22, 0.24);
         }
 
         .question-header {
@@ -1498,8 +1498,8 @@ export default function PvPBattleArena({
         }
 
         .subject-tag {
-          color: #7c3aed;
-          background: #f3e8ff;
+          color: #ea580c;
+          background: #ffedd5;
           padding: 4px 10px;
           border-radius: 8px;
           text-transform: capitalize;
@@ -1575,8 +1575,8 @@ export default function PvPBattleArena({
         }
 
         .battle-opt-btn:hover:not(:disabled) {
-          border-color: #9d74ff;
-          background: #fbf9ff;
+          border-color: #f97316;
+          background: #fff7ed;
           transform: translateY(-2px);
         }
 
@@ -1584,8 +1584,8 @@ export default function PvPBattleArena({
           width: 30px;
           height: 30px;
           border-radius: 8px;
-          background: #ede9fe;
-          color: #7c3aed;
+          background: #ffedd5;
+          color: #ea580c;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -1621,9 +1621,9 @@ export default function PvPBattleArena({
           text-align: center;
           font-size: 0.85rem;
           font-weight: 700;
-          color: #6366f1;
+          color: #c2410c;
           padding: 10px;
-          background: #eef2ff;
+          background: #fff7ed;
           border-radius: 12px;
         }
 
@@ -1650,7 +1650,7 @@ export default function PvPBattleArena({
 
         .pulsing-swords {
           animation: swordsPulse 1.5s infinite alternate;
-          color: #7c3aed;
+          color: #ea580c;
         }
 
         @keyframes swordsPulse {
@@ -1689,7 +1689,7 @@ export default function PvPBattleArena({
         .countdown-number {
           font-size: 4.5rem;
           font-weight: 900;
-          color: #7c3aed;
+          color: #ea580c;
           animation: popCountdown 0.8s infinite;
         }
 
@@ -1771,7 +1771,7 @@ export default function PvPBattleArena({
         .final-score {
           font-size: 1.1rem;
           font-weight: 900;
-          color: #7c3aed;
+          color: #ea580c;
         }
 
         .xp-reward-box {
@@ -1791,12 +1791,12 @@ export default function PvPBattleArena({
           padding: 14px;
           border-radius: 16px;
           border: none;
-          background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+          background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
           color: white;
           font-size: 1rem;
           font-weight: 800;
           cursor: pointer;
-          box-shadow: 0 8px 20px rgba(124, 58, 237, 0.3);
+          box-shadow: 0 8px 20px rgba(234, 88, 12, 0.3);
           transition: transform 0.2s ease;
         }
 

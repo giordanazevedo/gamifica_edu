@@ -226,10 +226,10 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
 
         .challenge-panel {
           overflow: hidden;
-          border: 1px solid #e9d5ff;
+          border: 1px solid #fed7aa;
           border-radius: 28px;
-          background: linear-gradient(160deg, #fff 0%, #faf5ff 100%);
-          box-shadow: 0 18px 45px rgba(109, 40, 217, 0.12);
+          background: linear-gradient(160deg, #fff 0%, #fff7ed 100%);
+          box-shadow: 0 18px 45px rgba(234, 88, 12, 0.12);
         }
 
         .challenge-heading {
@@ -238,7 +238,7 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
           align-items: center;
           padding: 28px 20px 20px;
           text-align: center;
-          background: radial-gradient(circle at 50% 0%, rgba(196, 181, 253, 0.38), transparent 65%);
+          background: radial-gradient(circle at 50% 0%, rgba(253, 186, 116, 0.35), transparent 65%);
         }
 
         .challenge-icon {
@@ -248,13 +248,13 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
           place-items: center;
           margin-bottom: 12px;
           border-radius: 18px;
-          background: linear-gradient(145deg, #8b5cf6, #6d28d9);
+          background: linear-gradient(145deg, #f97316, #dc2626);
           color: white;
-          box-shadow: 0 8px 18px rgba(109, 40, 217, 0.24);
+          box-shadow: 0 8px 18px rgba(220, 38, 38, 0.24);
         }
 
         .challenge-eyebrow {
-          color: #7c3aed;
+          color: #ea580c;
           font-size: 0.65rem;
           font-weight: 900;
           letter-spacing: 0.12em;
@@ -294,8 +294,8 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
           gap: 7px;
           padding: 9px 12px;
           border-radius: 999px;
-          background: #f3e8ff;
-          color: #6d28d9;
+          background: #ffedd5;
+          color: #c2410c;
           font-size: 0.78rem;
           font-weight: 850;
         }
@@ -309,11 +309,11 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
           padding: 12px 22px;
           border: 0;
           border-radius: 15px;
-          background: linear-gradient(135deg, #7c3aed, #5b21b6);
+          background: linear-gradient(135deg, #f97316, #dc2626);
           color: white;
           font-size: 0.9rem;
           font-weight: 900;
-          box-shadow: 0 9px 20px rgba(109, 40, 217, 0.22);
+          box-shadow: 0 9px 20px rgba(220, 38, 38, 0.22);
           cursor: pointer;
         }
 
@@ -330,20 +330,20 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
           overflow: hidden;
           margin: 16px 0 22px;
           border-radius: 999px;
-          background: #ede9fe;
+          background: #ffedd5;
         }
 
         .challenge-progress-track span {
           display: block;
           height: 100%;
           border-radius: inherit;
-          background: linear-gradient(90deg, #a78bfa, #7c3aed);
+          background: linear-gradient(90deg, #fb923c, #dc2626);
           transition: width 0.25s ease;
         }
 
         .challenge-question-count {
           display: block;
-          color: #8b5cf6;
+          color: #ea580c;
           font-size: 0.67rem;
           font-weight: 900;
           letter-spacing: 0.1em;
@@ -381,7 +381,7 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
           transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
         }
 
-        .challenge-answer:not(:disabled):hover { border-color: #a78bfa; background: #faf5ff; transform: translateY(-2px); }
+        .challenge-answer:not(:disabled):hover { border-color: #fb923c; background: #fff7ed; transform: translateY(-2px); }
         .challenge-answer.correct { border-color: #34d399; background: #ecfdf5; color: #047857; }
         .challenge-answer.incorrect { border-color: #f87171; background: #fef2f2; color: #b91c1c; }
         .challenge-answer.dimmed { opacity: 0.55; }
@@ -412,7 +412,7 @@ export default function MultiplicationChallenge({ onComplete, onExit }) {
 
         .challenge-xp-reward {
           margin-bottom: 16px;
-          color: #6d28d9;
+          color: #ea580c;
           font-size: 2rem;
           font-weight: 950;
         }

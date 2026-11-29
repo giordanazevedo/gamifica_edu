@@ -376,8 +376,8 @@ export default function ShopModal({
         .badge {
           font-size: 0.65rem;
           font-weight: 800;
-          background: #f3e8ff;
-          color: #7c3aed;
+          background: #ffedd5;
+          color: #ea580c;
           padding: 2px 8px;
           border-radius: 6px;
         }
@@ -405,11 +405,11 @@ export default function ShopModal({
           display: flex;
           align-items: center;
           gap: 14px;
-          background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+          background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
           color: white;
           padding: 14px 18px;
           border-radius: 20px;
-          box-shadow: 0 8px 20px rgba(49, 46, 129, 0.3);
+          box-shadow: 0 8px 20px rgba(220, 38, 38, 0.28);
         }
 
         .preview-avatar-circle {
@@ -433,7 +433,7 @@ export default function ShopModal({
 
         .preview-label {
           font-size: 0.75rem;
-          color: #93c5fd;
+          color: #fef3c7;
           font-weight: 700;
         }
 
@@ -444,8 +444,8 @@ export default function ShopModal({
 
         /* UPLOAD PRÓPRIO */
         .custom-upload-box {
-          background: #fdf4ff;
-          border: 2px dashed #d8b4fe;
+          background: #fff7ed;
+          border: 2px dashed #fdba74;
           border-radius: 18px;
           padding: 14px;
           text-align: center;
@@ -456,7 +456,7 @@ export default function ShopModal({
         }
 
         .upload-trigger-btn {
-          background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+          background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
           color: white;
           border: none;
           padding: 10px 18px;
@@ -467,7 +467,7 @@ export default function ShopModal({
           align-items: center;
           gap: 8px;
           cursor: pointer;
-          box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+          box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
           transition: transform 0.2s ease;
         }
 
@@ -477,7 +477,7 @@ export default function ShopModal({
 
         .upload-tip {
           font-size: 0.72rem;
-          color: #7e22ce;
+          color: #c2410c;
           font-weight: 600;
         }
 
@@ -515,7 +515,7 @@ export default function ShopModal({
 
         .tab-btn.active {
           background: white;
-          color: #7c3aed;
+          color: #ea580c;
           box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
 
@@ -537,7 +537,7 @@ export default function ShopModal({
           gap: 14px;
           padding: 14px;
           border-radius: 18px;
-          background: linear-gradient(135deg, #f5f3ff, #eff6ff);
+          background: linear-gradient(135deg, #fff7ed, #fef2f2);
         }
 
         .account-avatar {
@@ -550,7 +550,7 @@ export default function ShopModal({
           overflow: hidden;
           flex-shrink: 0;
           background: white;
-          border: 2px solid #c4b5fd;
+          border: 2px solid #fdba74;
         }
 
         .account-details {
@@ -596,8 +596,8 @@ export default function ShopModal({
         }
 
         .account-input:focus {
-          outline: 2px solid #c4b5fd;
-          border-color: #8b5cf6;
+          outline: 2px solid #fdba74;
+          border-color: #f97316;
         }
 
         .account-input.readonly {
@@ -617,7 +617,7 @@ export default function ShopModal({
         }
 
         .account-stats strong {
-          color: #5b21b6;
+          color: #ea580c;
         }
 
         .account-error,
@@ -675,8 +675,8 @@ export default function ShopModal({
 
         .avatar-card:hover {
           transform: translateY(-2px);
-          border-color: #9d74ff;
-          background: #fbf9ff;
+          border-color: #f97316;
+          background: #fff7ed;
         }
 
         .avatar-card.selected {
@@ -712,8 +712,8 @@ export default function ShopModal({
         }
 
         .equip-btn {
-          background: #ede9fe;
-          color: #7c3aed;
+          background: #ffedd5;
+          color: #ea580c;
           border: none;
           padding: 4px 10px;
           border-radius: 8px;

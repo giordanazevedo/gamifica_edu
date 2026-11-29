@@ -119,7 +119,7 @@ export default function BattleInviteModal({ currentProfile, onAcceptBattle }) {
           padding: 24px;
           text-align: center;
           box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-          border: 3px solid #7c3aed;
+          border: 3px solid #f97316;
           display: flex;
           flex-direction: column;
           align-items: center;
@@ -136,8 +136,8 @@ export default function BattleInviteModal({ currentProfile, onAcceptBattle }) {
           width: 70px;
           height: 70px;
           border-radius: 50%;
-          background: #f3e8ff;
-          color: #7c3aed;
+          background: #ffedd5;
+          color: #ea580c;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -193,7 +193,7 @@ export default function BattleInviteModal({ currentProfile, onAcceptBattle }) {
         }
 
         .challenger-meta span {
-          color: #7c3aed;
+          color: #ea580c;
           font-size: 0.75rem;
           font-weight: 700;
         }

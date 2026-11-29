@@ -647,7 +647,7 @@ export default function QuizGame({ subject, grade, topic, initialDifficulty = 'm
 
         .option-card.selected {
           border-color: var(--primary);
-          background: #F5F3FF;
+          background: #FFF7ED;
           transform: scale(1.01);
         }
 

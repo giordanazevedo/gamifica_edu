@@ -3,7 +3,7 @@ import { BookOpen, Calculator, FlaskConical, Landmark, Globe, MessageCircle, Pal
 import { curriculum } from '../data/curriculum';
 
 const allSubjects = [
-  { id: 'portugues', name: 'Português', icon: <BookOpen size={18} />, color: '#9D74FF' },
+  { id: 'portugues', name: 'Português', icon: <BookOpen size={18} />, color: '#EA580C' },
   { id: 'matematica', name: 'Matemática', icon: <Calculator size={18} />, color: '#4FB0FF' },
   { id: 'ciencias', name: 'Ciências', icon: <FlaskConical size={18} />, color: '#10B981' },
   { id: 'historia', name: 'História', icon: <Landmark size={18} />, color: '#F59E0B' },
@@ -11,7 +11,7 @@ const allSubjects = [
   { id: 'ingles', name: 'Inglês', icon: <MessageCircle size={18} />, color: '#EF4444' },
   { id: 'arte', name: 'Arte', icon: <Palette size={18} />, color: '#EC4899' },
   { id: 'ed_fisica', name: 'Ed. Física', icon: <Activity size={18} />, color: '#F97316' },
-  { id: 'religiao', name: 'Ensino Relig.', icon: <Heart size={18} />, color: '#8B5CF6' },
+  { id: 'religiao', name: 'Ensino Relig.', icon: <Heart size={18} />, color: '#D97706' },
 ];
 
 export default function MainMap({ userGrade, completedTopics, onSelectTopic, initialSubjectId }) {
@@ -296,7 +296,7 @@ export default function MainMap({ userGrade, completedTopics, onSelectTopic, ini
           max-height: 100%;
           overflow-y: auto;
           padding: 28px;
-          border: 1px solid rgba(157, 116, 255, 0.2);
+          border: 1px solid rgba(249, 115, 22, 0.22);
           border-radius: 26px;
           background: #fff;
           box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
@@ -326,7 +326,7 @@ export default function MainMap({ userGrade, completedTopics, onSelectTopic, ini
         }
 
         .difficulty-modal-eyebrow {
-          color: #7c3aed;
+          color: #ea580c;
           font-size: 0.7rem;
           font-weight: 900;
           letter-spacing: 1px;
@@ -370,13 +370,13 @@ export default function MainMap({ userGrade, completedTopics, onSelectTopic, ini
         }
 
         .difficulty-option:hover {
-          border-color: #c4b5fd;
+          border-color: #fdba74;
           transform: translateY(-1px);
         }
 
         .difficulty-option.selected {
-          border-color: #8b5cf6;
-          background: #f5f3ff;
+          border-color: #f97316;
+          background: #fff7ed;
         }
 
         .difficulty-option-icon {
@@ -421,8 +421,8 @@ export default function MainMap({ userGrade, completedTopics, onSelectTopic, ini
         }
 
         .difficulty-option.selected .difficulty-option-check {
-          border-color: #7c3aed;
-          background: #7c3aed;
+          border-color: #ea580c;
+          background: #ea580c;
         }
 
         .difficulty-modal-actions {
@@ -448,9 +448,9 @@ export default function MainMap({ userGrade, completedTopics, onSelectTopic, ini
         }
 
         .difficulty-start {
-          background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+          background: linear-gradient(135deg, #f97316, #dc2626);
           color: #fff;
-          box-shadow: 0 6px 14px rgba(109, 40, 217, 0.22);
+          box-shadow: 0 6px 14px rgba(220, 38, 38, 0.24);
         }
 
         .difficulty-start:disabled {

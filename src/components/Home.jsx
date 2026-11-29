@@ -1,7 +1,7 @@
 import React from 'react';
 
 const subjects = [
-  { id: 'portugues', name: 'Língua Portuguesa', icon: '📚', color: '#9D74FF', desc: 'Gramática, textos e literatura', bg: 'linear-gradient(135deg, #F3E8FF, #E0C8FF)' },
+  { id: 'portugues', name: 'Língua Portuguesa', icon: '📚', color: '#EA580C', desc: 'Gramática, textos e literatura', bg: 'linear-gradient(135deg, #FFEDD5, #FED7AA)' },
   { id: 'matematica', name: 'Matemática', icon: '🔢', color: '#4FB0FF', desc: 'Cálculos e raciocínio lógico', bg: 'linear-gradient(135deg, #E0F2FE, #BAE6FD)' },
   { id: 'ciencias', name: 'Ciências da Natureza', icon: '🔬', color: '#10B981', desc: 'Física, química e biologia', bg: 'linear-gradient(135deg, #D1FAE5, #A7F3D0)' },
   { id: 'historia', name: 'História', icon: '🏺', color: '#F59E0B', desc: 'Viagem pelo passado', bg: 'linear-gradient(135deg, #FEF3C7, #FDE68A)' },
@@ -9,7 +9,7 @@ const subjects = [
   { id: 'ingles', name: 'Língua Inglesa', icon: '🗣️', color: '#EF4444', desc: 'Idiomas e comunicação', bg: 'linear-gradient(135deg, #FEE2E2, #FECACA)' },
   { id: 'arte', name: 'Arte', icon: '🎨', color: '#EC4899', desc: 'Cores, formas e expressão', bg: 'linear-gradient(135deg, #FCE7F3, #FBCFE8)' },
   { id: 'ed_fisica', name: 'Educação Física', icon: '⚽', color: '#F97316', desc: 'Corpo e movimento', bg: 'linear-gradient(135deg, #FFEDD5, #FDBA74)' },
-  { id: 'religiao', name: 'Ensino Religioso', icon: '🕊️', color: '#8B5CF6', desc: 'Diversidade e ética', bg: 'linear-gradient(135deg, #EDE9FE, #DDD6FE)' },
+  { id: 'religiao', name: 'Ensino Religioso', icon: '🕊️', color: '#D97706', desc: 'Diversidade e ética', bg: 'linear-gradient(135deg, #FEF3C7, #FDE68A)' },
 ];
 
 export default function Home({ onStartGame }) {

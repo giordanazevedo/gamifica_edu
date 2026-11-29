@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800;900&display=swap');
 
 :root {
-  /* Core Colors */
+  color-scheme: light only;
+
+  /* Core Colors (Logo Theme: Red & Orange) */
   --primary: #EF4444;
-  /* Vibrant Lilac */
-  --primary-light: #fc3b00;
-  --secondary: #4FB0FF;
-  /* Bright Blue */
-  --secondary-light: #8CD0FF;
+  --primary-light: #F97316;
+  --secondary: #F97316;
+  --secondary-light: #FDBA74;
 
   /* Semantic Colors */
   --success: #10B981;
@@ -18,8 +18,8 @@
   --danger-light: #FEE2E2;
 
   /* Surface & Background */
-  --background: #F8FAFC;
-  --surface: rgba(255, 255, 255, 0.7);
+  --background: #FFFFFF;
+  --surface: rgba(255, 255, 255, 0.92);
   --surface-solid: #FFFFFF;
 
   /* Typography */
@@ -28,7 +28,7 @@
   --text-light: #94A3B8;
 
   /* UI Elements */
-  --border-light: rgba(157, 116, 255, 0.15);
+  --border-light: rgba(249, 115, 22, 0.18);
   --radius-sm: 12px;
   --radius-md: 20px;
   --radius-lg: 32px;
@@ -38,8 +38,13 @@
   --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
   --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
-  --shadow-glow-primary: 0 10px 25px -5px rgba(222, 8, 8, 0.4);
-  --shadow-glow-secondary: 0 10px 25px -5px rgba(79, 176, 255, 0.4);
+  --shadow-glow-primary: 0 10px 25px -5px rgba(239, 68, 68, 0.35);
+  --shadow-glow-secondary: 0 10px 25px -5px rgba(249, 115, 22, 0.35);
+}
+
+html {
+  color-scheme: light only;
+  background-color: #FFFFFF;
 }
 
 * {
@@ -50,13 +55,18 @@
 }
 
 body {
-  background-color: var(--background);
+  background-color: #FFFFFF;
   color: var(--text-main);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   overflow-x: hidden;
   position: relative;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: #FFFFFF;
 }
 
 /* Background Decorators for Glassmorphism */

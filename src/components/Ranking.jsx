@@ -212,7 +212,7 @@ export default function Ranking({ fetchRanking, currentUid, onBack }) {
           gap: 8px;
           margin-bottom: 20px;
           padding: 16px 8px;
-          background: linear-gradient(135deg, #1a162b, #2d2450);
+          background: linear-gradient(135deg, #ea580c, #dc2626);
           border-radius: 20px;
         }
 
@@ -252,7 +252,7 @@ export default function Ranking({ fetchRanking, currentUid, onBack }) {
         }
 
         .podium-xp {
-          color: rgba(255,255,255,0.6);
+          color: rgba(255,255,255,0.88);
           font-size: 0.7rem;
           font-weight: 600;
         }
@@ -293,7 +293,7 @@ export default function Ranking({ fetchRanking, currentUid, onBack }) {
         }
 
         .retry-btn {
-          background: #6366f1;
+          background: #ea580c;
           color: white;
           border: none;
           border-radius: 10px;
@@ -316,8 +316,8 @@ export default function Ranking({ fetchRanking, currentUid, onBack }) {
         .rank-item:hover { transform: translateX(2px); }
 
         .rank-item.is-me {
-          border-color: #a78bfa;
-          background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+          border-color: #fb923c;
+          background: linear-gradient(135deg, #fff7ed, #ffedd5);
         }
 
         .rank-item.rank-gold { border-left: 4px solid #FFD700; }
@@ -365,7 +365,7 @@ export default function Ranking({ fetchRanking, currentUid, onBack }) {
         }
 
         .you-badge {
-          background: #6366f1;
+          background: #ea580c;
           color: white;
           font-size: 0.65rem;
           font-weight: 800;

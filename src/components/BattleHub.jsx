@@ -515,11 +515,11 @@ export default function BattleHub({
 
         /* BANNER DE MODO */
         .mode-switch-card {
-          background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+          background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
           border-radius: 20px;
           padding: 16px 20px;
           color: white;
-          box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.3);
+          box-shadow: 0 10px 25px -5px rgba(234, 88, 12, 0.3);
         }
 
         .mode-banner {
@@ -537,7 +537,7 @@ export default function BattleHub({
 
         .mode-info p {
           font-size: 0.8rem;
-          color: #e0e7ff;
+          color: #ffedd5;
           margin-top: 4px;
         }
 
@@ -552,7 +552,7 @@ export default function BattleHub({
 
         .switch-to-solo-btn {
           background: rgba(255, 255, 255, 0.95);
-          color: #4f46e5;
+          color: #dc2626;
           border: none;
           padding: 8px 14px;
           border-radius: 12px;
@@ -575,7 +575,7 @@ export default function BattleHub({
           display: flex;
           align-items: center;
           justify-content: space-between;
-          border: 1px solid rgba(157, 116, 255, 0.25);
+          border: 1px solid rgba(249, 115, 22, 0.25);
           box-shadow: 0 4px 12px rgba(0,0,0,0.03);
         }
 
@@ -594,7 +594,7 @@ export default function BattleHub({
         .code-display {
           font-size: 1.15rem;
           font-weight: 900;
-          color: #7c3aed;
+          color: #ea580c;
           letter-spacing: 1px;
         }
 
@@ -602,8 +602,8 @@ export default function BattleHub({
           display: flex;
           align-items: center;
           gap: 6px;
-          background: #f3e8ff;
-          color: #7c3aed;
+          background: #ffedd5;
+          color: #ea580c;
           border: none;
           padding: 8px 14px;
           border-radius: 10px;
@@ -614,7 +614,7 @@ export default function BattleHub({
         }
 
         .copy-code-btn:hover {
-          background: #ede9fe;
+          background: #fed7aa;
         }
 
         /* ABAS */
@@ -645,7 +645,7 @@ export default function BattleHub({
 
         .hub-tab-btn.active {
           background: white;
-          color: #7c3aed;
+          color: #ea580c;
           box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
 
@@ -690,8 +690,8 @@ export default function BattleHub({
         }
 
         .subj-pill.active {
-          background: #7c3aed;
-          border-color: #7c3aed;
+          background: #ea580c;
+          border-color: #ea580c;
           color: white;
         }
 
@@ -701,7 +701,7 @@ export default function BattleHub({
           padding: 24px 18px;
           text-align: center;
           box-shadow: 0 6px 20px rgba(0,0,0,0.05);
-          border: 2px dashed rgba(124, 58, 237, 0.3);
+          border: 2px dashed rgba(249, 115, 22, 0.35);
           display: flex;
           flex-direction: column;
           align-items: center;
@@ -712,11 +712,11 @@ export default function BattleHub({
           width: 80px;
           height: 80px;
           border-radius: 50%;
-          background: #f3e8ff;
+          background: #ffedd5;
           display: flex;
           align-items: center;
           justify-content: center;
-          color: #7c3aed;
+          color: #ea580c;
           margin-bottom: 4px;
         }
 
@@ -778,13 +778,13 @@ export default function BattleHub({
           gap: 9px;
           margin-top: 8px;
           padding: 20px 18px 16px;
-          border: 1px solid #e9d5ff;
+          border: 1px solid #fed7aa;
           border-radius: 22px;
           background:
-            radial-gradient(circle at 50% 0%, rgba(216, 180, 254, 0.3), transparent 42%),
-            linear-gradient(145deg, #faf5ff, #fff 68%);
-          box-shadow: 0 12px 28px rgba(124, 58, 237, 0.1);
-          color: #7c3aed;
+            radial-gradient(circle at 50% 0%, rgba(253, 186, 116, 0.3), transparent 42%),
+            linear-gradient(145deg, #fff7ed, #fff 68%);
+          box-shadow: 0 12px 28px rgba(234, 88, 12, 0.12);
+          color: #ea580c;
           text-align: center;
         }
 
@@ -800,7 +800,7 @@ export default function BattleHub({
         .searching-orbit-ring {
           position: absolute;
           inset: 2px;
-          border: 2px dashed #c4b5fd;
+          border: 2px dashed #fdba74;
           border-radius: 50%;
           animation: searchOrbit 9s linear infinite;
         }
@@ -811,9 +811,9 @@ export default function BattleHub({
           display: grid;
           place-items: center;
           border-radius: 17px;
-          background: linear-gradient(145deg, #8b5cf6, #6d28d9);
+          background: linear-gradient(145deg, #f97316, #dc2626);
           color: white;
-          box-shadow: 0 8px 18px rgba(109, 40, 217, 0.28);
+          box-shadow: 0 8px 18px rgba(220, 38, 38, 0.28);
           animation: searchPulse 1.8s ease-in-out infinite;
         }
 
@@ -841,7 +841,7 @@ export default function BattleHub({
           font-size: 0.64rem;
           font-weight: 900;
           letter-spacing: 0.12em;
-          color: #8b5cf6;
+          color: #ea580c;
         }
 
         .searching-box > strong {
@@ -882,8 +882,8 @@ export default function BattleHub({
         .cancel-search-btn {
           margin-top: 4px;
           background: white;
-          border: 1px solid #ddd6fe;
-          color: #6d28d9;
+          border: 1px solid #fed7aa;
+          color: #c2410c;
           padding: 9px 16px;
           border-radius: 12px;
           font-size: 0.78rem;
@@ -893,7 +893,7 @@ export default function BattleHub({
         }
 
         .cancel-search-btn:hover {
-          background: #f5f3ff;
+          background: #fff7ed;
           transform: translateY(-1px);
         }
 
@@ -922,11 +922,11 @@ export default function BattleHub({
         }
 
         .friend-input:focus {
-          border-color: #7c3aed;
+          border-color: #ea580c;
         }
 
         .add-btn {
-          background: #7c3aed;
+          background: #ea580c;
           color: white;
           border: none;
           padding: 12px 16px;
@@ -1029,9 +1029,9 @@ export default function BattleHub({
         }
 
         .challenge-btn {
-          background: #f3e8ff;
-          color: #7c3aed;
-          border: 1px solid #d8b4fe;
+          background: #ffedd5;
+          color: #ea580c;
+          border: 1px solid #fdba74;
           padding: 8px 12px;
           border-radius: 10px;
           font-size: 0.8rem;
@@ -1044,7 +1044,7 @@ export default function BattleHub({
         }
 
         .challenge-btn:hover {
-          background: #7c3aed;
+          background: #ea580c;
           color: white;
         }
 
@@ -1109,7 +1109,7 @@ export default function BattleHub({
           justify-content: center;
           gap: 8px;
           padding: 24px;
-          color: #7c3aed;
+          color: #ea580c;
           font-weight: 600;
           font-size: 0.85rem;
         }

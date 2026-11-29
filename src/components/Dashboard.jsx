@@ -93,7 +93,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
         </div>
         
         <div className="subjects-grid">
-          <div className="subject-card" onClick={() => onNavigate && onNavigate('map', 'portugues')} style={{ '--card-color': 'rgba(157, 116, 255, 0.15)', '--icon-color': '#9D74FF' }}>
+          <div className="subject-card" onClick={() => onNavigate && onNavigate('map', 'portugues')} style={{ '--card-color': 'rgba(234, 88, 12, 0.15)', '--icon-color': '#EA580C' }}>
             <div className="subject-icon" style={{ background: 'var(--card-color)', color: 'var(--icon-color)' }}><BookOpen size={24} /></div>
             <h4>Português</h4>
             <p>Trilha Completa</p>
@@ -133,7 +133,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
             <h4>Ed. Física</h4>
             <p>Trilha Completa</p>
           </div>
-          <div className="subject-card" onClick={() => onNavigate && onNavigate('map', 'religiao')} style={{ '--card-color': 'rgba(139, 92, 246, 0.15)', '--icon-color': '#8B5CF6' }}>
+          <div className="subject-card" onClick={() => onNavigate && onNavigate('map', 'religiao')} style={{ '--card-color': 'rgba(217, 119, 6, 0.15)', '--icon-color': '#D97706' }}>
             <div className="subject-icon" style={{ background: 'var(--card-color)', color: 'var(--icon-color)' }}><Heart size={24} /></div>
             <h4>Ensino Relig.</h4>
             <p>Trilha Completa</p>
@@ -176,10 +176,10 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
           gap: 12px;
           margin: 16px 0;
           padding: 15px;
-          border: 1px solid #c4b5fd;
+          border: 1px solid #fed7aa;
           border-radius: 18px;
-          background: linear-gradient(110deg, #f5f3ff, #eff6ff);
-          color: #5b21b6;
+          background: linear-gradient(110deg, #fff7ed, #fef2f2);
+          color: #9a3412;
           cursor: pointer;
           font: inherit;
           text-align: left;
@@ -187,7 +187,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
         }
 
         .ai-study-launch:hover {
-          box-shadow: 0 8px 20px rgba(91, 33, 182, 0.12);
+          box-shadow: 0 8px 20px rgba(234, 88, 12, 0.14);
           transform: translateY(-2px);
         }
 
@@ -199,7 +199,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
           place-items: center;
           border-radius: 15px;
           background: white;
-          color: #7c3aed;
+          color: #ea580c;
         }
 
         .ai-study-launch-copy {
@@ -257,12 +257,12 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
         }
 
         .pvp-card {
-          border-color: #d8b4fe;
-          background: linear-gradient(180deg, #ffffff 0%, #faf5ff 100%);
+          border-color: #fed7aa;
+          background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%);
         }
 
         .pvp-card:hover {
-          border-color: #7c3aed;
+          border-color: #f97316;
         }
 
         .mode-badge {
@@ -316,7 +316,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
         }
 
         .mode-action-link.pvp-link {
-          color: #7c3aed;
+          color: #ea580c;
         }
 
         /* Stats Card */
@@ -418,7 +418,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
         }
 
         .see-all-link {
-          color: #6366f1;
+          color: #ea580c;
           font-size: 0.9rem;
           font-weight: 600;
           cursor: pointer;
@@ -455,7 +455,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
           margin-bottom: 12px;
         }
 
-        .subject-icon.math { background-color: #ede9fe; color: #8b5cf6; }
+        .subject-icon.math { background-color: #ffedd5; color: #ea580c; }
         .subject-icon.portuguese { background-color: #ffe4e6; color: #f43f5e; }
         .subject-icon.science { background-color: #dcfce7; color: #22c55e; }
         .subject-icon.history { background-color: #fef3c7; color: #f59e0b; }
@@ -474,7 +474,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
 
         /* Active Challenge */
         .active-challenge-card {
-          background: linear-gradient(135deg, #6366f1, #4f46e5);
+          background: linear-gradient(135deg, #f97316, #dc2626);
           border-radius: 16px;
           padding: 20px;
           display: flex;
@@ -482,7 +482,7 @@ export default function Dashboard({ onNavigate, xp = 0, streak = 1, completedTod
           align-items: center;
           color: white;
           cursor: pointer;
-          box-shadow: 0 10px 20px rgba(79, 70, 229, 0.3);
+          box-shadow: 0 10px 20px rgba(220, 38, 38, 0.28);
         }
 
         .challenge-info {
